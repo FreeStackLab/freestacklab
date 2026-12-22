@@ -329,3 +329,5 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?path=%2F&security=&encryption=none&type=ws&sni=152.69.226.63#%40FreeStackLab%20%7C%20%F0%9F%87%B0%F0%9F%87%B7%20KR
 
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?path=%2F&security=&encryption=none&type=ws#%40FreeStackLab%20%7C%20%F0%9F%87%B0%F0%9F%87%B7%20KR
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40FreeStackLab%20%7C%20%F0%9F%87%A8%F0%9F%87%B4%20CO

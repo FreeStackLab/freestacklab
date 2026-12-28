@@ -147,3 +147,17 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@162.19.28.118:52014?security=realit
 vmess://eyJhZGQiOiAiMTYzLjE5Mi4xMS44NyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLCAiaWQiOiAiZDQyNDcxYzAtMWUwYS00OWYyLTg4OGMtMzYyOTg2OWU0ZDc4IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2Q0MjQ3MWMwLTFlMGEtNDlmMi04ODhjLTM2Mjk4NjllNGQ3OC12bSIsICJwb3J0IjogIjIwODYiLCAicHMiOiAiQEZyZWVTdGFja0xhYiB8IPCfh7rwn4e4IFVTIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIiIsICJ2IjogIjIifQ==
 
 vmess://eyJhZGQiOiAiMTI2LjI1LjY5LjI0MSIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiM2I4MTk0NzEtY2IzOC00MWE4LWFkMTEtODEzMjViYzE2ZWUzIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLzNiODE5NDcxLWNiMzgtNDFhOC1hZDExLTgxMzI1YmMxNmVlMy12bSIsICJwb3J0IjogIjIwODIiLCAicHMiOiAiQEZyZWVTdGFja0xhYiB8IPCfh6/wn4e1IEpQIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIiIsICJ2IjogIjIifQ==
+
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=&encryption=none&headerType=&type=tcp&sni=150.95.109.109#%40FreeStackLab%20%7C%20%F0%9F%87%BB%F0%9F%87%B3%20VN
+
+vless://1439cc9b-8906-45fc-aff0-205df9826cdf@44.227.253.200:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dlnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws99-11a7.ir-learn.com#%40FreeStackLab%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.108.41.80:19999#%40FreeStackLab%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US
+
+vmess://eyJhZGQiOiAiMTQwLjIzOC4yLjgxIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICIyZjA1ZTM1OC0wNzU4LTQ1ZWYtOThjMC0yM2U5NzVhZDJjNDYiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvMmYwNWUzNTgtMDc1OC00NWVmLTk4YzAtMjNlOTc1YWQyYzQ2LXZtIiwgInBvcnQiOiAiMzk4OTIiLCAicHMiOiAiQEZyZWVTdGFja0xhYiB8IPCfh7Dwn4e3IEtSIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIiIsICJ2IjogIjIifQ==
+
+vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?path=%2F&security=&encryption=none&type=ws#%40FreeStackLab%20%7C%20%F0%9F%87%A6%F0%9F%87%BA%20AU
+
+vless://5c03c190-b7e7-40ee-bdff-df71a1be8e29@217.142.185.237:2053?path=%2F&security=&encryption=none&type=ws#%40FreeStackLab%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20SG
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuSEliNDR6dUhoampjVmVSSkRxRlZXeGdYNEN0ZjYyUw@usa.sorcekade.ir:1080#%40FreeStackLab
